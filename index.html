@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ilusao.ia - Lucrando com Inteligência Artificial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #ffffff; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gradient-blue { background: linear-gradient(135deg, #1e40af, #3b82f6); }
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .card-blur { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    </style>
+</head>
+<body class="selection:bg-blue-500 selection:text-white">
+
+    <!-- Header -->
+    <header class="py-6 border-b border-white/10 sticky top-0 bg-black/80 backdrop-blur-md z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <span class="text-2xl font-black tracking-tighter gradient-text">ilusao.ia</span>
+            <a href="#preço" class="bg-white/10 hover:bg-white/20 text-white text-xs font-bold py-2 px-4 rounded-full border border-white/20 transition-all">
+                OFERTA LIMITADA
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 px-6 text-center max-w-5xl mx-auto">
+        <h1 class="text-4xl md:text-7xl font-black mb-8 leading-tight tracking-tight">
+            Aprenda a usar Inteligência Artificial para criar <span class="gradient-text">fontes de renda</span> na internet, mesmo começando do zero.
+        </h1>
+
+        <div class="inline-block p-1 rounded-2xl bg-gradient-to-r from-blue-500 to-purple-600 mb-10">
+            <div class="bg-black rounded-xl px-8 py-6">
+                <p class="text-gray-400 line-through text-sm uppercase tracking-widest">DE R$ 197,00</p>
+                <p class="text-5xl font-black text-white">POR APENAS <span class="text-green-400">R$ 97,00</span></p>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <a href="#preço" class="btn-pulse inline-block bg-green-500 hover:bg-green-600 text-white font-extrabold py-6 px-12 rounded-2xl text-xl transition-all shadow-xl shadow-green-500/20">
+                EU QUERO ESSA OFERTA ESPECIAL
+            </a>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="bg-red-600 py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p class="font-black text-lg uppercase tracking-tighter mb-4 italic">MAS VOCÊ PRECISA CORRER! AS VENDAS PROMOCIONAIS SERÃO ENCERRADAS EM:</p>
+            <div class="flex justify-center gap-6 md:gap-12">
+                <div class="flex flex-col"><span class="text-4xl md:text-5xl font-black" id="days">29</span><span class="text-[10px] uppercase font-bold opacity-80 italic">Dias</span></div>
+                <div class="flex flex-col"><span class="text-4xl md:text-5xl font-black" id="hours">07</span><span class="text-[10px] uppercase font-bold opacity-80 italic">Horas</span></div>
+                <div class="flex flex-col"><span class="text-4xl md:text-5xl font-black" id="minutes">34</span><span class="text-[10px] uppercase font-bold opacity-80 italic">Minutos</span></div>
+                <div class="flex flex-col"><span class="text-4xl md:text-5xl font-black text-white" id="seconds">52</span><span class="text-[10px] uppercase font-bold opacity-80 italic">Segundos</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="py-24 px-6 container mx-auto">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl md:text-4xl font-bold mb-12 text-center">Se você ainda não está ganhando dinheiro com IA, provavelmente é por um desses motivos:</h2>
+
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="card-blur p-6 rounded-2xl flex items-start space-x-4">
+                    <span class="text-red-500 font-bold text-xl leading-none">✕</span>
+                    <p class="text-gray-300">Você acha que é complicado demais</p>
+                </div>
+                <div class="card-blur p-6 rounded-2xl flex items-start space-x-4">
+                    <span class="text-red-500 font-bold text-xl leading-none">✕</span>
+                    <p class="text-gray-300">Você não sabe por onde começar</p>
+                </div>
+                <div class="card-blur p-6 rounded-2xl flex items-start space-x-4">
+                    <span class="text-red-500 font-bold text-xl leading-none">✕</span>
+                    <p class="text-gray-300">Você vê um monte de gente falando, mas ninguém explica o caminho real</p>
+                </div>
+                <div class="card-blur p-6 rounded-2xl flex items-start space-x-4">
+                    <span class="text-red-500 font-bold text-xl leading-none">✕</span>
+                    <p class="text-gray-300">Ou você acha que isso é "coisa de gente muito técnica"</p>
+                </div>
+            </div>
+
+            <div class="mt-20 text-center space-y-6">
+                <h3 class="text-3xl font-black underline decoration-blue-500 underline-offset-8 uppercase italic">A verdade é simples:</h3>
+                <p class="text-xl text-gray-300 leading-relaxed max-w-3xl mx-auto">
+                    Nunca foi tão fácil transformar ideias em produtos, vídeos, páginas e projetos que podem gerar dinheiro.
+                    E nunca teve tanta gente perdendo tempo tentando descobrir isso sozinho.
+                </p>
+                <a href="#preço" class="inline-block text-blue-400 hover:text-blue-300 font-black text-xl uppercase tracking-widest pt-4">
+                    quero aprender &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Intro -->
+    <section class="py-24 bg-zinc-900/50 border-y border-white/5 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-6 italic"><span class="gradient-text">ilusao.ia</span></h2>
+                <p class="text-xl text-gray-400">Um treinamento prático que te ensina caminhos reais para monetizar a Inteligência Artificial.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-2xl font-bold uppercase italic border-l-4 border-blue-500 pl-4">Mesmo que você:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-gray-300"><span class="bg-green-500/20 text-green-400 rounded-full p-1 mr-3">✓</span> Nunca tenha vendido nada online</li>
+                        <li class="flex items-center text-gray-300"><span class="bg-green-500/20 text-green-400 rounded-full p-1 mr-3">✓</span> Não saiba editar vídeos</li>
+                        <li class="flex items-center text-gray-300"><span class="bg-green-500/20 text-green-400 rounded-full p-1 mr-3">✓</span> Não saiba programar</li>
+                        <li class="flex items-center text-gray-300"><span class="bg-green-500/20 text-green-400 rounded-full p-1 mr-3">✓</span> Não entenda nada de tecnologia</li>
+                    </ul>
+                </div>
+                <div class="bg-blue-600/10 p-8 rounded-3xl border border-blue-500/20">
+                    <p class="font-bold text-center mb-6">Comece agora com segurança:</p>
+                    <a href="#preço" class="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center font-black py-4 px-6 rounded-xl transition-all shadow-lg shadow-blue-500/20">
+                        EU QUERO ESSA OFERTA ESPECIAL
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practical Content -->
+    <section class="py-24 px-6 container mx-auto">
+        <h2 class="text-3xl md:text-5xl font-black text-center mb-16 uppercase italic">O que você vai aprender na prática?</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="card-blur p-8 rounded-3xl hover:border-blue-500/50 transition-all group">
+                <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">🎬</div>
+                <h4 class="text-xl font-bold mb-3">Vídeos Virais</h4>
+                <p class="text-gray-400 text-sm">Crie vídeos profissionais e virais sem precisar aparecer ou ter equipamentos caros.</p>
+            </div>
+            <div class="card-blur p-8 rounded-3xl hover:border-blue-500/50 transition-all group">
+                <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">👤</div>
+                <h4 class="text-xl font-bold mb-3">Clones de IA</h4>
+                <p class="text-gray-400 text-sm">Aprenda a clonar voz e imagem para criar conteúdos automatizados em escala.</p>
+            </div>
+            <div class="card-blur p-8 rounded-3xl hover:border-blue-500/50 transition-all group">
+                <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">🎨</div>
+                <h4 class="text-xl font-bold mb-3">Design & Vendas</h4>
+                <p class="text-gray-400 text-sm">Crie imagens, páginas, anúncios e roteiros que vendem qualquer produto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience -->
+    <section class="py-24 bg-white text-black px-6">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-16">
+            <div>
+                <h3 class="text-3xl font-black mb-8 italic uppercase">Esse curso é pra você que:</h3>
+                <ul class="space-y-4 font-semibold">
+                    <li class="flex items-start">🔵 <span class="ml-2">Quer ganhar dinheiro na internet</span></li>
+                    <li class="flex items-start">🔵 <span class="ml-2">Quer entrar no mercado digital</span></li>
+                    <li class="flex items-start">🔵 <span class="ml-2">Quer uma nova fonte de renda</span></li>
+                    <li class="flex items-start">🔵 <span class="ml-2">Quer usar IA como ferramenta de trabalho</span></li>
+                    <li class="flex items-start">🔵 <span class="ml-2">Quer aproveitar essa onda antes que fique saturado</span></li>
+                </ul>
+            </div>
+            <div class="bg-gray-100 p-8 rounded-3xl">
+                <h3 class="text-3xl font-black mb-8 italic uppercase">❌ Não é pra você se:</h3>
+                <ul class="space-y-4 text-gray-600 font-medium italic">
+                    <li>- Você quer dinheiro sem fazer nada</li>
+                    <li>- Você não quer aprender nem aplicar</li>
+                    <li>- Você busca por uma "fórmula mágica"</li>
+                </ul>
+                <div class="mt-8">
+                    <a href="#preço" class="block w-full bg-black text-white text-center py-4 rounded-xl font-black uppercase">Esse curso é pra mim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer & Pricing -->
+    <section id="preço" class="py-24 px-6 bg-gradient-to-b from-black to-zinc-900">
+        <div class="max-w-2xl mx-auto text-center card-blur p-10 md:p-16 rounded-[3rem] border-blue-500/30">
+            <h2 class="text-2xl font-bold text-gray-400 mb-2 uppercase tracking-widest">O que você recebe:</h2>
+            <div class="text-left space-y-4 mb-12">
+                <p class="flex items-center">✨ Treinamento passo a passo</p>
+                <p class="flex items-center">✨ Aulas práticas e diretas</p>
+                <p class="flex items-center">✨ Ferramentas organizadas</p>
+                <p class="flex items-center">✨ Estruturas prontas de uso</p>
+                <p class="flex items-center text-blue-400 font-bold">✨ Atualizações constantes inclusas</p>
+                <p class="flex items-center text-green-400 font-bold">✨ Comunidade de Alunos no WhatsApp</p>
+            </div>
+            <p class="text-lg font-bold text-red-500 uppercase italic mb-2">TUDO ISSO POR APENAS</p>
+            <div class="flex justify-center items-center gap-2 mb-2">
+                <span class="text-3xl font-bold self-start mt-2">R$</span>
+                <span class="text-8xl font-black tracking-tighter">97<span class="text-3xl">,00</span></span>
+            </div>
+            <p class="text-gray-500 text-sm mb-10 font-bold">(Sim, não é o valor da parcela, é o valor total)</p>
+
+            <a href="#" class="btn-pulse block w-full bg-green-500 hover:bg-green-600 text-white font-black py-6 px-12 rounded-2xl text-2xl transition-all uppercase mb-6">
+                EU QUERO ESTA OFERTA ESPECIAL
+            </a>
+
+            <p class="text-xs text-gray-400">Acesso imediato após a confirmação do pagamento.</p>
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <section class="py-24 px-6 text-center max-w-4xl mx-auto border-t border-white/10">
+        <div class="inline-block p-4 rounded-full bg-white/5 mb-8">
+            <svg class="w-16 h-16 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04kM12 21.75c-2.676 0-5.216-.584-7.499-1.632A11.973 11.973 0 012.25 12c0-2.676.584-5.216 1.632-7.499A11.973 11.973 0 0112 2.25c2.676 0 5.216.584 7.499 1.632A11.973 11.973 0 0121.75 12c0 2.676-.584 5.216-1.632 7.499A11.973 11.973 0 0112 21.75z"></path></svg>
+        </div>
+        <h2 class="text-3xl font-black mb-6 uppercase italic">Garantia Incondicional de 7 Dias</h2>
+        <p class="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto">
+            Você pode entrar no <strong>ilusao.ia</strong> hoje sem correr nenhum risco.
+            Assista às aulas, teste as ferramentas e, se por qualquer motivo não gostar, peça o reembolso total em até 7 dias. <strong>Risco 100% meu.</strong>
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 bg-black px-6 text-center">
+        <p class="text-2xl font-black tracking-tighter gradient-text mb-4 italic">ilusao.ia</p>
+        <p class="text-gray-600 text-xs tracking-widest">&copy; 2026 ilusao.ia. TODOS OS DIREITOS RESERVADOS.</p>
+    </footer>
+
+    <!-- Countdown Script -->
+    <script>
+        function updateTimer() {
+            const daysEl = document.getElementById('days');
+            const hoursEl = document.getElementById('hours');
+            const minsEl = document.getElementById('minutes');
+            const secsEl = document.getElementById('seconds');
+
+            let d = parseInt(daysEl.innerText);
+            let h = parseInt(hoursEl.innerText);
+            let m = parseInt(minsEl.innerText);
+            let s = parseInt(secsEl.innerText);
+
+            if (s > 0) s--;
+            else {
+                s = 59;
+                if (m > 0) m--;
+                else {
+                    m = 59;
+                    if (h > 0) h--;
+                    else {
+                        h = 23;
+                        if (d > 0) d--;
+                    }
+                }
+            }
+
+            daysEl.innerText = d.toString().padStart(2, '0');
+            hoursEl.innerText = h.toString().padStart(2, '0');
+            minsEl.innerText = m.toString().padStart(2, '0');
+            secsEl.innerText = s.toString().padStart(2, '0');
+        }
+        setInterval(updateTimer, 1000);
+    </script>
+
+</body>
+</html>
